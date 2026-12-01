@@ -67,7 +67,7 @@
       "name": "BONSAI PROJECT",
       "alternateName": "盆栽企画",
       "url": "https://mizotan.github.io/bonsaiproject/",
-      "logo": "https://mizotan.github.io/halloweenluckydraw/rogo.png",
+      "logo": "https://mizotan.github.io/bonsaiproject/rogo.png",
       "email": "bonsai.project.2026@gmail.com"
     }
   }
@@ -604,6 +604,65 @@
       font-size: 11.5px;
       letter-spacing: 0.04em;
     }
+
+    /* 先行プレイ 2ステップ＆QRレイアウト */
+    .tester-flow {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin-top: 14px;
+    }
+    .tester-qr-pair {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+    }
+    .tester-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+      min-width: 0;
+    }
+    .tester-qr {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex-shrink: 0;
+      gap: 4px;
+    }
+    .tester-qr img {
+      width: 104px;
+      height: 104px;
+      border-radius: 6px;
+      background: #ffffff;
+      padding: 4px;
+      border: 1px solid rgba(255, 165, 0, 0.45);
+    }
+    .tester-qr-label {
+      font-size: 10.5px;
+      color: var(--text-muted);
+    }
+    @media (max-width: 768px) {
+      html, body {
+        background-attachment: scroll;
+      }
+    }
+    @media (max-width: 540px) {
+      .tester-flow {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .tester-buttons .link-btn,
+      .tester-buttons .store-btn {
+        width: 100%;
+        text-align: center;
+      }
+      .tester-qr {
+        margin-top: 4px;
+      }
+    }
   </style>
 </head>
 <body>
@@ -646,22 +705,31 @@
         "Halloween lucky draw" is currently in Google Play Early Access (Closed Testing). Anyone can join for free in two simple steps below.
       </p>
       <div class="tester-steps-box">
-        <strong>1.</strong> まず「先行プレイ（クローズドテスト）に参加（Googleグループ）」からグループへ参加<br>
-        <strong>2.</strong> 下の「先行プレイ / クローズドテスト参加URL」または「Google Playで開く」からアプリを入手
+        <strong>1.</strong> 「① 先行プレイに登録（初回のみ / Googleグループへ登録）」からグループへ参加<br>
+        <strong>2.</strong> 「② 登録後DL」またはスマホ用QRコードからアプリを入手（※初回はリンク先の「テスターになる」をタップ）
       </div>
-      <div class="tester-actions">
-        <a class="store-btn" href="https://groups.google.com/g/bonsaiproject2026/about" target="_blank" rel="noopener noreferrer">
-          ① 先行プレイ（クローズドテスト）に参加（Googleグループ） →
-        </a>
-        <a class="link-btn" href="https://play.google.com/apps/testing/jp.bonsai.halloweenluckydraw" target="_blank" rel="noopener noreferrer">
-          ② For Closed Testers (先行プレイ / クローズドテスト参加URL) →
-        </a>
-        <a class="link-btn" href="https://play.google.com/store/apps/details?id=jp.bonsai.halloweenluckydraw" target="_blank" rel="noopener noreferrer">
-          Google Playで開く →
-        </a>
+      <div class="tester-flow">
+        <div class="tester-buttons">
+          <a class="link-btn" href="https://groups.google.com/g/bonsaiproject2026/" target="_blank" rel="noopener noreferrer">
+            ① 先行プレイに登録（初回のみ / Googleグループへ登録）
+          </a>
+          <a class="store-btn" href="https://play.google.com/apps/testing/jp.bonsai.halloweenluckydraw" target="_blank" rel="noopener noreferrer">
+            ② 登録後DL（テスト参加＆ダウンロード） →
+          </a>
+        </div>
+        <div class="tester-qr-pair">
+          <div class="tester-qr">
+            <img src="qr_bonsaiproject2026.png" alt="先行プレイ登録（Googleグループ）スマホ用QRコード" onerror="this.parentElement.style.display='none';">
+            <span class="tester-qr-label">① 先行プレイ登録QR（初回のみ）</span>
+          </div>
+          <div class="tester-qr">
+            <img src="qr_hld.png" alt="Halloween lucky draw 登録後DL用QRコード" onerror="this.parentElement.style.display='none';">
+            <span class="tester-qr-label">② 登録後DL用QR（Halloween lucky draw）</span>
+          </div>
+        </div>
       </div>
       <p class="tester-note">
-        ※Googleアカウントでログインして参加する簡単な仕組みです（無料・いつでも退会できます）。
+        ※Googleアカウントでログインして参加する無料・いつでも退会できる仕組みです。
       </p>
     </section>
 
@@ -945,6 +1013,11 @@
         <li>
           <a class="link-btn" href="https://mizotan.github.io/privacypolicy/">
             🌐 Privacy Policy (多言語プライバシーポリシー一覧 / 50+ Languages) →
+          </a>
+        </li>
+        <li>
+          <a class="link-btn" href="https://mizotan.github.io/terms/">
+            🌐 Terms of Service (多言語利用規約一覧) →
           </a>
         </li>
       </ul>
