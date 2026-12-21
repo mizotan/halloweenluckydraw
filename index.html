@@ -42,27 +42,111 @@
   <meta property="og:locale:alternate" content="id_ID">
   <meta property="og:locale:alternate" content="ru_RU">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@robobonsai">
   <meta name="twitter:title" content="ハロウィンくじ Halloween Lucky Draw 公式ページ">
   <meta name="twitter:description" content="石のアーチと木の扉を3回ノックして遊ぶ、飛び出す絵本風ハロウィンくじアプリ。">
   <meta name="twitter:image" content="https://mizotan.github.io/halloweenluckydraw/1024x500.png">
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Halloween Lucky Draw",
-    "alternateName": "ハロウィンくじ",
-    "url": "https://mizotan.github.io/halloweenluckydraw/",
-    "image": "https://mizotan.github.io/halloweenluckydraw/1024x500.png",
-    "applicationCategory": "EntertainmentApplication",
-    "operatingSystem": "Android",
-    "inLanguage": ["ja", "en-US", "pt-BR", "es-419", "de-DE", "fr-FR", "it-IT", "id", "ru-RU"],
-    "author": {
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
       "@type": "Organization",
+      "@id": "https://mizotan.github.io/bonsaiproject/#organization",
       "name": "BONSAI PROJECT",
-      "url": "https://mizotan.github.io/bonsaiproject/"
+      "alternateName": "盆栽企画",
+      "url": "https://mizotan.github.io/bonsaiproject/",
+      "logo": "https://mizotan.github.io/bonsaiproject/rogo.png",
+      "email": "bonsai.project.2026@gmail.com",
+      "sameAs": [
+        "https://x.com/robobonsai",
+        "https://github.com/mizotan"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://mizotan.github.io/halloweenluckydraw/#app",
+      "name": "Halloween Lucky Draw",
+      "alternateName": "ハロウィンくじ",
+      "url": "https://mizotan.github.io/halloweenluckydraw/",
+      "image": "https://mizotan.github.io/halloweenluckydraw/1024x500.png",
+      "applicationCategory": "EntertainmentApplication",
+      "operatingSystem": "Android",
+      "description": "石のアーチと木の扉を3回ノックして遊ぶ、飛び出す絵本のようなハロウィンくじアプリ。お菓子もいたずらも自由に編集でき、長押しのおとな専用設定や買い切り広告非表示パスも備えています。",
+      "inLanguage": [
+        "ja",
+        "en-US",
+        "pt-BR",
+        "es-419",
+        "de-DE",
+        "fr-FR",
+        "it-IT",
+        "id",
+        "ru-RU"
+      ],
+      "dateModified": "2026-12-21",
+      "author": {
+        "@id": "https://mizotan.github.io/bonsaiproject/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "JPY",
+        "description": "基本無料（上部固定バナー広告あり）。1回限りの買い切り「広告非表示パス」で広告を永久に非表示（月額なし）。"
+      },
+      "datePublished": "2026-10-08"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://mizotan.github.io/halloweenluckydraw/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "BONSAI PROJECT 公式ポータル",
+          "item": "https://mizotan.github.io/bonsaiproject/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Halloween Lucky Draw",
+          "item": "https://mizotan.github.io/halloweenluckydraw/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mizotan.github.io/halloweenluckydraw/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "無料で遊べますか？サブスクリプションはありますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "基本機能はすべて無料で遊べます。広告を消す「広告非表示パス」は1回限りの買い切りで、月額などのサブスクリプションはありません。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "アカウント登録や個人情報の入力は必要ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不要です。アカウント登録や個人情報の収集は一切行わず、作成したお菓子・いたずらリストは端末内にのみ保存されます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "対応OSとクローズドテストの参加方法を教えてください。",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Android専用です。初回のみGoogleグループ（bonsaiproject2026）に参加した後、Google Playのテストページから承認してインストールできます。"
+          }
+        }
+      ]
     }
-  }
+  ]
+}
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -810,6 +894,43 @@
       text-wrap: pretty;
     }
 
+
+    /* ---- Minimal Hairline FAQ (AEO · Zero Cards) ---- */
+    .faq-ledger {
+      margin-top: 40px;
+      padding-top: 28px;
+      border-top: 1px solid var(--rule-strong);
+    }
+    .faq-ledger details {
+      border-bottom: 1px solid var(--rule-thin);
+      padding: 13px 0;
+    }
+    .faq-ledger summary {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .faq-ledger summary::-webkit-details-marker { display: none; }
+    .faq-ledger summary::after {
+      content: "+";
+      font-family: var(--font-display);
+      font-size: 18px;
+      color: var(--gouache-orange);
+      flex-shrink: 0;
+    }
+    .faq-ledger details[open] summary::after { content: "−"; }
+    .faq-ledger details p {
+      margin-top: 10px;
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
     .is-hidden {
       display: none !important;
     }
@@ -883,7 +1004,7 @@
       </div>
       <div class="masthead-brand-row">
         <div class="masthead-title-wrap">
-          <img class="masthead-icon" src="512x512.png" alt="Halloween Lucky Draw">
+          <img class="masthead-icon" src="512x512.png" alt="Halloween Lucky Draw" loading="lazy" decoding="async">
           <div class="masthead-wordmark">Halloween Lucky Draw</div>
         </div>
         <span class="masthead-status" id="status-badge">クローズドテスト実施中 · Android</span>
@@ -908,7 +1029,7 @@
           </div>
 
           <figure class="hero-plate">
-            <img src="1024x500.png" alt="Halloween Lucky Draw Stage">
+            <img src="1024x500.webp" alt="Halloween Lucky Draw Stage" width="1024" height="500">
             <figcaption class="hero-figcaption">
               <span data-i18n="figCaption">ハッピーハロウィン♪</span>
               <span>ANDROID</span>
@@ -1113,7 +1234,7 @@
                 <li data-i18n="joinStep3">3. ストアからアプリをインストール</li>
               </ol>
               <div class="hero-actions">
-                <a class="btn-editorial btn-primary" id="btn-group-link" href="https://groups.google.com/g/bonsai-project-testers" target="_blank" rel="noopener noreferrer" data-i18n="joinBtnGroup">Googleグループに参加</a>
+                <a class="btn-editorial btn-primary" id="btn-group-link" href="https://groups.google.com/g/bonsaiproject2026/" target="_blank" rel="noopener noreferrer" data-i18n="joinBtnGroup">Googleグループに参加</a>
                 <a class="btn-editorial btn-secondary" id="btn-test-store-link" href="https://play.google.com/apps/testing/jp.bonsai.halloweenluckydraw" target="_blank" rel="noopener noreferrer" data-i18n="joinBtnStore">Google Play テストページ</a>
               </div>
             </div>
@@ -1128,11 +1249,28 @@
 
           <aside class="qr-block">
             <div class="qr-frame">
-              <img src="qr_hld.png" alt="QR Code for Halloween Lucky Draw">
+              <img src="qr_hld.png" alt="QR Code for Halloween Lucky Draw" loading="lazy" decoding="async" width="140" height="140">
             </div>
             <div class="qr-caption" data-i18n="qrCaption">スマートフォンで読み取り</div>
             <div class="qr-sub" data-i18n="qrSub">Android 端末から直接アクセスできます</div>
           </aside>
+        </div>
+
+
+        <div class="faq-ledger" id="faq">
+          <h3 class="spec-ledger-title">FAQ</h3>
+          <details>
+            <summary>無料で遊べますか？サブスクリプションはありますか？</summary>
+            <p>基本機能はすべて無料で遊べます。広告を消す「広告非表示パス」は1回限りの買い切りで、月額などのサブスクリプションはありません。</p>
+          </details>
+          <details>
+            <summary>アカウント登録や個人情報の入力は必要ですか？</summary>
+            <p>不要です。アカウント登録や個人情報の収集は一切行わず、作成したお菓子・いたずらリストは端末内にのみ保存されます。</p>
+          </details>
+          <details>
+            <summary>対応OSとクローズドテストの参加方法を教えてください。</summary>
+            <p>Android専用です。初回のみGoogleグループ（bonsaiproject2026）に参加した後、Google Playのテストページから承認してインストールできます。</p>
+          </details>
         </div>
 
         <div class="spec-ledger">
@@ -1164,7 +1302,7 @@
     <div class="container">
       <div class="footer-inner">
         <a class="footer-brand" href="https://mizotan.github.io/bonsaiproject/" target="_blank" rel="noopener noreferrer">
-          <img class="footer-logo" src="rogo.png" alt="BONSAI PROJECT">
+          <img class="footer-logo" src="rogo.png" alt="BONSAI PROJECT" loading="lazy" decoding="async" width="64" height="64">
         </a>
         <nav class="footer-links" aria-label="Footer Links">
           <a class="footer-link" href="https://mizotan.github.io/bonsaiproject/" target="_blank" rel="noopener noreferrer" data-i18n="footerPortal">盆栽企画 公式ポータル</a>
@@ -1184,7 +1322,7 @@
          Change 'closed_test' to 'release' when Google Play production is live.
          ===================================================================== */
       const APP_RELEASE_MODE = 'closed_test'; // 'closed_test' | 'release'
-      const GOOGLE_GROUP_URL = 'https://groups.google.com/g/bonsai-project-testers';
+      const GOOGLE_GROUP_URL = 'https://groups.google.com/g/bonsaiproject2026/';
       const PLAY_TEST_URL = 'https://play.google.com/apps/testing/jp.bonsai.halloweenluckydraw';
       const PLAY_PROD_URL = 'https://play.google.com/store/apps/details?id=jp.bonsai.halloweenluckydraw';
 
