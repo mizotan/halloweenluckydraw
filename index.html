@@ -114,36 +114,40 @@
           "item": "https://mizotan.github.io/halloweenluckydraw/"
         }
       ]
+    }
+  ]
+}
+</script>
+  <script type="application/ld+json" id="faqJsonLd">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://mizotan.github.io/halloweenluckydraw/#faq",
+  "inLanguage": "ja",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "無料で遊べますか？サブスクリプションはありますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "基本機能はすべて無料で遊べます。広告を消す「広告非表示パス」は1回限りの買い切りで、月額などのサブスクリプションはありません。"
+      }
     },
     {
-      "@type": "FAQPage",
-      "@id": "https://mizotan.github.io/halloweenluckydraw/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "無料で遊べますか？サブスクリプションはありますか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "基本機能はすべて無料で遊べます。広告を消す「広告非表示パス」は1回限りの買い切りで、月額などのサブスクリプションはありません。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "アカウント登録や個人情報の入力は必要ですか？",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "不要です。アカウント登録や個人情報の収集は一切行わず、作成したお菓子・いたずらリストは端末内にのみ保存されます。"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "対応OSとクローズドテストの参加方法を教えてください。",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Android専用です。初回のみGoogleグループ（bonsaiproject2026）に参加した後、Google Playのテストページから承認してインストールできます。"
-          }
-        }
-      ]
+      "@type": "Question",
+      "name": "アカウント登録や個人情報の入力は必要ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不要です。アカウント登録や個人情報の収集は一切行わず、作成したお菓子・いたずらリストは端末内にのみ保存されます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "対応OSとクローズドテストの参加方法を教えてください。",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Android専用です。初回のみGoogleグループ（bonsaiproject2026）に参加した後、Google Playのテストページから承認してインストールできます。"
+      }
     }
   ]
 }
@@ -1257,19 +1261,19 @@
         </div>
 
 
-        <div class="faq-ledger" id="faq">
-          <h3 class="spec-ledger-title">FAQ</h3>
+        <div class="faq-ledger" id="faq" role="region" aria-label="よくある質問">
+          <h3 class="spec-ledger-title" data-i18n="faqTitle">よくある質問</h3>
           <details>
-            <summary>無料で遊べますか？サブスクリプションはありますか？</summary>
-            <p>基本機能はすべて無料で遊べます。広告を消す「広告非表示パス」は1回限りの買い切りで、月額などのサブスクリプションはありません。</p>
+            <summary data-i18n="faqQ1">無料で遊べますか？サブスクリプションはありますか？</summary>
+            <p data-i18n="faqA1">基本機能はすべて無料で遊べます。広告を消す「広告非表示パス」は1回限りの買い切りで、月額などのサブスクリプションはありません。</p>
           </details>
           <details>
-            <summary>アカウント登録や個人情報の入力は必要ですか？</summary>
-            <p>不要です。アカウント登録や個人情報の収集は一切行わず、作成したお菓子・いたずらリストは端末内にのみ保存されます。</p>
+            <summary data-i18n="faqQ2">アカウント登録や個人情報の入力は必要ですか？</summary>
+            <p data-i18n="faqA2">不要です。アカウント登録や個人情報の収集は一切行わず、作成したお菓子・いたずらリストは端末内にのみ保存されます。</p>
           </details>
           <details>
-            <summary>対応OSとクローズドテストの参加方法を教えてください。</summary>
-            <p>Android専用です。初回のみGoogleグループ（bonsaiproject2026）に参加した後、Google Playのテストページから承認してインストールできます。</p>
+            <summary data-i18n="faqQ3">対応OSとクローズドテストの参加方法を教えてください。</summary>
+            <p data-i18n="faqA3">Android専用です。初回のみGoogleグループ（bonsaiproject2026）に参加した後、Google Playのテストページから承認してインストールできます。</p>
           </details>
         </div>
 
@@ -1330,6 +1334,13 @@
       const DICT = {
   "ja": {
     "htmlLang": "ja",
+    "faqTitle": "よくある質問",
+    "faqQ1": "無料で遊べますか？サブスクリプションはありますか？",
+    "faqA1": "基本機能はすべて無料で遊べます。広告を消す「広告非表示パス」は1回限りの買い切りで、月額などのサブスクリプションはありません。",
+    "faqQ2": "アカウント登録や個人情報の入力は必要ですか？",
+    "faqA2": "不要です。アカウント登録や個人情報の収集は一切行わず、作成したお菓子・いたずらリストは端末内にのみ保存されます。",
+    "faqQ3": "対応OSとクローズドテストの参加方法を教えてください。",
+    "faqA3": "Android専用です。初回のみGoogleグループ（bonsaiproject2026）に参加した後、Google Playのテストページから承認してインストールできます。",
     "dirLabel": "日本語",
     "pageTitle": "ハロウィンくじ Halloween Lucky Draw 公式ページ | 盆栽企画 BONSAI PROJECT",
     "metaDesc": "石のアーチと木の扉を3回ノックして遊ぶ、飛び出す絵本のようなハロウィンくじアプリ。お菓子もいたずらも自由に編集でき、大人向けの安心設定や買い切り広告非表示パスも備えています。",
@@ -1421,6 +1432,13 @@
   },
   "en-US": {
     "htmlLang": "en-US",
+    "faqTitle": "FAQ",
+    "faqQ1": "Is it free to play? Is there a subscription?",
+    "faqA1": "All core features are free to play. The Ad-Free Pass is a one-time purchase with no monthly or recurring subscription.",
+    "faqQ2": "Do I need to create an account or enter personal information?",
+    "faqA2": "No. No account registration or personal data collection is required, and your custom treat and trick lists are saved only on your device.",
+    "faqQ3": "Which OS is supported, and how do I join the closed test?",
+    "faqA3": "It is for Android. First join the BONSAI PROJECT Google Group (bonsaiproject2026), then opt in and install via the Google Play closed-test link.",
     "dirLabel": "English - US",
     "pageTitle": "Halloween Lucky Draw Official Site | BONSAI PROJECT",
     "metaDesc": "A pop-up storybook Halloween draw app for Android. Knock three times on the wooden door, customize up to 10 treats and 10 tricks, and enjoy thoughtful host controls with an optional one-time Ad-Free Pass.",
@@ -1512,6 +1530,13 @@
   },
   "pt-BR": {
     "htmlLang": "pt-BR",
+    "faqTitle": "Perguntas frequentes",
+    "faqQ1": "É gratuito para jogar? Existe assinatura?",
+    "faqA1": "Todos os recursos principais são gratuitos. O Passe Sem Anúncios é uma compra única, sem assinatura mensal.",
+    "faqQ2": "Preciso criar uma conta ou informar dados pessoais?",
+    "faqA2": "Não. Não há cadastro nem coleta de dados pessoais, e suas listas de doces e travessuras ficam salvas apenas no seu dispositivo.",
+    "faqQ3": "Qual sistema é compatível e como participar do teste fechado?",
+    "faqA3": "É exclusivo para Android. Primeiro entre no Google Group da BONSAI PROJECT (bonsaiproject2026) e depois aceite o convite e instale pelo link de teste do Google Play.",
     "dirLabel": "Português - Brasil",
     "pageTitle": "Halloween Lucky Draw Site Oficial | BONSAI PROJECT",
     "metaDesc": "Um aplicativo Android de sorteio de Halloween com cara de livro pop-up. Bata três vezes na porta de madeira, personalize até 10 doces e 10 travessuras e curta recursos pensados para adultos.",
@@ -1603,6 +1628,13 @@
   },
   "es-419": {
     "htmlLang": "es-419",
+    "faqTitle": "Preguntas frecuentes",
+    "faqQ1": "¿Es gratis para jugar? ¿Hay alguna suscripción?",
+    "faqA1": "Todas las funciones principales son gratuitas. El pase sin anuncios es una compra única, sin suscripciones mensuales.",
+    "faqQ2": "¿Necesito crear una cuenta o ingresar datos personales?",
+    "faqA2": "No. No requiere registro ni recopila datos personales; tus listas personalizadas de dulces y travesuras se guardan solo en tu dispositivo.",
+    "faqQ3": "¿Qué sistema operativo es compatible y cómo me uno a la prueba cerrada?",
+    "faqA3": "Es para Android. Primero únete al Google Group de BONSAI PROJECT (bonsaiproject2026) y luego acepta e instala desde el enlace de prueba de Google Play.",
     "dirLabel": "Español - Latinoamérica",
     "pageTitle": "Halloween Lucky Draw Sitio Oficial | BONSAI PROJECT",
     "metaDesc": "Una app Android de sorteo de Halloween inspirada en libros desplegables. Toca tres veces la puerta de madera, edita hasta 10 dulces y 10 trucos y disfruta ajustes pensados para adultos.",
@@ -1694,6 +1726,13 @@
   },
   "de-DE": {
     "htmlLang": "de-DE",
+    "faqTitle": "Häufige Fragen",
+    "faqQ1": "Ist das Spiel kostenlos? Gibt es ein Abo?",
+    "faqA1": "Alle Grundfunktionen sind kostenlos spielbar. Der Werbefrei-Pass ist ein einmaliger Kauf ohne monatliches Abonnement.",
+    "faqQ2": "Muss ich ein Konto erstellen oder persönliche Daten angeben?",
+    "faqA2": "Nein. Es gibt keine Kontopflicht und keine Erfassung persönlicher Daten; deine eigenen Süßes-und-Saures-Listen bleiben lokal auf deinem Gerät.",
+    "faqQ3": "Welches Betriebssystem wird unterstützt und wie nehme ich am geschlossenen Test teil?",
+    "faqA3": "Die App ist für Android. Tritt zuerst der BONSAI PROJECT Google Group (bonsaiproject2026) bei und installiere sie anschließend über den Google-Play-Testlink.",
     "dirLabel": "Deutsch",
     "pageTitle": "Halloween Lucky Draw Offizielle Seite | BONSAI PROJECT",
     "metaDesc": "Eine Android-App für Halloween-Verlosungen im Stil eines Pop-up-Bilderbuchs. Dreimal an die Holztür klopfen, bis zu 10 Süßes und 10 Saures frei gestalten und Werbung dauerhaft ausblenden.",
@@ -1785,6 +1824,13 @@
   },
   "fr-FR": {
     "htmlLang": "fr-FR",
+    "faqTitle": "Questions fréquentes",
+    "faqQ1": "Est-ce gratuit ? Y a-t-il un abonnement ?",
+    "faqA1": "Toutes les fonctions principales sont gratuites. Le Pass Sans Pub est un achat unique, sans abonnement mensuel.",
+    "faqQ2": "Faut-il créer un compte ou saisir des données personnelles ?",
+    "faqA2": "Non. Aucun compte ni aucune collecte de données personnelles n'est nécessaire ; vos listes de bonbons et de farces restent uniquement sur votre appareil.",
+    "faqQ3": "Quel système est pris en charge et comment rejoindre le test fermé ?",
+    "faqA3": "L'application est conçue pour Android. Rejoignez d'abord le groupe Google BONSAI PROJECT (bonsaiproject2026), puis inscrivez-vous et installez via le lien de test Google Play.",
     "dirLabel": "Français",
     "pageTitle": "Halloween Lucky Draw Site Officiel | BONSAI PROJECT",
     "metaDesc": "Une application Android de tirage d'Halloween façon livre animé. Frappez trois fois à la porte en bois, personnalisez jusqu'à 10 bonbons et 10 sorts et profitez de réglages pensés pour les adultes.",
@@ -1876,6 +1922,13 @@
   },
   "it-IT": {
     "htmlLang": "it-IT",
+    "faqTitle": "Domande frequenti",
+    "faqQ1": "È gratuito giocare? C'è un abbonamento?",
+    "faqA1": "Tutte le funzioni principali sono gratuite. Il Pass Senza Pubblicità è un acquisto una tantum, senza abbonamenti mensili.",
+    "faqQ2": "Devo creare un account o inserire dati personali?",
+    "faqA2": "No. Non è richiesta alcuna registrazione né raccolta di dati personali; le tue liste di dolcetti e scherzetti restano salvate solo sul dispositivo.",
+    "faqQ3": "Quale sistema operativo è supportato e come partecipo al test chiuso?",
+    "faqA3": "È per Android. Unisciti prima al Google Group di BONSAI PROJECT (bonsaiproject2026), poi accetta e installa dal link di test di Google Play.",
     "dirLabel": "Italiano",
     "pageTitle": "Halloween Lucky Draw Sito Ufficiale | BONSAI PROJECT",
     "metaDesc": "Un'app Android di estrazione di Halloween ispirata ai libri pop-up. Bussa tre volte alla porta di legno, personalizza fino a 10 dolcetti e 10 scherzetti e gestisci tutto con calma dalle opzioni per adulti.",
@@ -1967,6 +2020,13 @@
   },
   "id": {
     "htmlLang": "id",
+    "faqTitle": "Pertanyaan Umum",
+    "faqQ1": "Apakah gratis dimainkan? Apakah ada langganan?",
+    "faqA1": "Semua fitur utama gratis dimainkan. Pass Bebas Iklan adalah pembelian satu kali tanpa langganan bulanan.",
+    "faqQ2": "Apakah perlu membuat akun atau memasukkan data pribadi?",
+    "faqA2": "Tidak. Tidak ada pendaftaran akun atau pengumpulan data pribadi, dan daftar permen serta kejahilan Anda hanya disimpan di perangkat.",
+    "faqQ3": "OS apa yang didukung dan bagaimana cara ikut uji tertutup?",
+    "faqA3": "Khusus Android. Pertama gabung ke Google Group BONSAI PROJECT (bonsaiproject2026), lalu setujui dan instal melalui tautan uji Google Play.",
     "dirLabel": "Bahasa Indonesia",
     "pageTitle": "Halloween Lucky Draw Situs Resmi | BONSAI PROJECT",
     "metaDesc": "Aplikasi undian Halloween untuk Android bergaya buku pop-up. Ketuk pintu kayu tiga kali, atur hingga 10 permen dan 10 tantangan jahil, lengkap dengan pengaturan khusus orang dewasa.",
@@ -2058,6 +2118,13 @@
   },
   "ru-RU": {
     "htmlLang": "ru-RU",
+    "faqTitle": "Частые вопросы",
+    "faqQ1": "Игра бесплатная? Есть ли подписка?",
+    "faqA1": "Все основные функции бесплатны. Пропуск без рекламы — это разовая покупка без ежемесячной подписки.",
+    "faqQ2": "Нужно ли создавать аккаунт или вводить личные данные?",
+    "faqA2": "Нет. Регистрация и сбор личных данных не требуются, а ваши списки сладостей и шалостей хранятся только на устройстве.",
+    "faqQ3": "Какая ОС поддерживается и как присоединиться к закрытому тестированию?",
+    "faqA3": "Приложение для Android. Сначала вступите в Google Группу BONSAI PROJECT (bonsaiproject2026), затем подтвердите участие и установите по ссылке тестирования в Google Play.",
     "dirLabel": "Русский",
     "pageTitle": "Halloween Lucky Draw Официальный сайт | BONSAI PROJECT",
     "metaDesc": "Приложение для Android с хэллоуинским розыгрышем в духе книги-панорамы. Постучите три раза в деревянную дверь, настройте до 10 угощений и 10 шалостей и играйте спокойно с защитой для взрослых.",
@@ -2261,6 +2328,25 @@
           btn.classList.toggle('is-active', active);
           btn.setAttribute('aria-pressed', active ? 'true' : 'false');
         });
+
+        const faqSec = document.getElementById('faq');
+        if (faqSec && t.faqTitle) faqSec.setAttribute('aria-label', t.faqTitle);
+        const faqLd = document.getElementById('faqJsonLd');
+        if (faqLd && t.faqQ1) {
+          try {
+            faqLd.textContent = JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'FAQPage',
+              '@id': 'https://mizotan.github.io/halloweenluckydraw/#faq',
+              'inLanguage': t.htmlLang,
+              'mainEntity': [
+                { '@type': 'Question', 'name': t.faqQ1, 'acceptedAnswer': { '@type': 'Answer', 'text': t.faqA1 } },
+                { '@type': 'Question', 'name': t.faqQ2, 'acceptedAnswer': { '@type': 'Answer', 'text': t.faqA2 } },
+                { '@type': 'Question', 'name': t.faqQ3, 'acceptedAnswer': { '@type': 'Answer', 'text': t.faqA3 } }
+              ]
+            });
+          } catch (_) {}
+        }
 
         applyReleaseMode(t);
 
